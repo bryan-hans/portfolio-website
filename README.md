@@ -1,8 +1,6 @@
 # Bryan Han — Portfolio
 
-Personal portfolio for **Bryan Han**, a Computer Science student at Carleton University (AI/ML stream). The site highlights projects, skills, and contact info with a full-viewport hero featuring an interactive black-hole scene.
-
-**Live demo:** add your deployed URL here after publishing.
+**Live demo:** https://bryanhanportfolio.netlify.app/
 
 ## Features
 
