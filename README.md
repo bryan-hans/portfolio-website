@@ -32,8 +32,6 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173). Do not open `index.html` directly — the app must run through the Vite dev server.
-
 ### Scripts
 
 | Command | Description |
@@ -65,16 +63,6 @@ public/
 └── resume.pdf           # Linked from hero & header
 ```
 
-Edit **`src/data/content.ts`** to update projects, skills, facts, and social links without touching component logic.
-
-## Deploy
-
-1. Run `npm run build`.
-2. Upload the **`dist/`** folder to any static host (Vercel, Netlify, GitHub Pages, Render static site, etc.).
-3. Ensure **`public/resume.pdf`** exists before building so the Resume button works.
-
-For GitHub Pages, set the site base in `vite.config.ts` if the repo is not served from the domain root.
-
 ## Customization
 
 - **Hero text** — `src/components/Hero.tsx`
@@ -82,9 +70,6 @@ For GitHub Pages, set the site base in `vite.config.ts` if the repo is not serve
 - **Colors & layout** — `src/index.css` (`:root` variables)
 - **3D hero** — `src/components/HeroVisual.tsx` (star counts, black hole motion, comets)
 
-## License
-
-Personal portfolio — all rights reserved unless you choose to add an open-source license.
 
 ## Contact
 
