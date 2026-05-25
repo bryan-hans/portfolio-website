@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bryan Han — Computer Science student at Carleton University. Projects in web development and machine learning."
+    />
+    <title>Bryan Han</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,600&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="file-warning" hidden>
+      <h1>Start the dev server first</h1>
+      <p>
+        This site is a React app and cannot run by opening this HTML file directly.
+      </p>
+      <ol>
+        <li>Open a terminal in the <code>website</code> folder</li>
+        <li>Run <code>npm run dev</code></li>
+        <li>Open <a href="http://localhost:5173/">http://localhost:5173/</a></li>
+      </ol>
+    </div>
+    <div id="root"></div>
+    <script>
+      if (location.protocol === "file:") {
+        document.getElementById("file-warning").hidden = false;
+        document.getElementById("root").style.display = "none";
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
